@@ -2303,6 +2303,11 @@ select option {
 }
 
 @media (max-width: 768px) {
+  html,
+  body {
+    overscroll-behavior-y: none;
+  }
+
   .topbar {
     display: none;
   }
@@ -2318,7 +2323,7 @@ select option {
     padding: calc(8px + env(safe-area-inset-top, 0px)) 14px 8px;
     background: var(--surface);
     border-bottom: 1px solid var(--border);
-    touch-action: pan-y;
+    touch-action: none;
   }
 
   .mobile-passage-btn {
@@ -2375,6 +2380,20 @@ select option {
   .mobile-status-dot.eng {
     background: var(--eng-tint);
     color: var(--eng-accent);
+  }
+
+  .mobile-controls-pill {
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+    padding: 0 10px;
+    height: 36px;
+    border-radius: 999px;
+    font-size: 0.78rem;
+    font-weight: 600;
+    color: var(--ochre);
+    background: var(--ochre-tint);
+    border: 1px solid var(--ochre);
   }
 
   .mobile-mini-btn {
@@ -2508,7 +2527,7 @@ select option {
   .mobile-shade-handle {
     width: 100%;
     margin-top: 8px;
-    padding: 10px;
+    padding: 12px 10px;
     border: none;
     background: transparent;
     color: var(--muted);
@@ -2517,6 +2536,7 @@ select option {
     justify-content: center;
     gap: 6px;
     font-size: 0.78rem;
+    touch-action: none;
   }
 
   /* Full-Screen Distraction-Free Central Reading Frame */

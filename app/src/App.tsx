@@ -529,11 +529,19 @@ export function App() {
         onTouchStart={(e) => {
           topTouchY.current = e.touches[0]?.clientY ?? null;
         }}
+        onTouchMove={(e) => {
+          const startY = topTouchY.current;
+          const curY = e.touches[0]?.clientY ?? null;
+          if (startY !== null && curY !== null && curY - startY > 24) {
+            topTouchY.current = null;
+            setMobileShadeOpen(true);
+          }
+        }}
         onTouchEnd={(e) => {
           const startY = topTouchY.current;
           const endY = e.changedTouches[0]?.clientY ?? null;
           topTouchY.current = null;
-          if (startY !== null && endY !== null && endY - startY > 28) {
+          if (startY !== null && endY !== null && endY - startY > 22) {
             setMobileShadeOpen(true);
           }
         }}
@@ -566,11 +574,12 @@ export function App() {
             </span>
           )}
           <button
-            className="mobile-mini-btn"
-            onClick={() => setResourcesTab("dictionary")}
-            aria-label="Learning Resources"
+            className="mobile-controls-pill"
+            onClick={() => setMobileShadeOpen((v) => !v)}
+            aria-label="Open Controls"
           >
-            <BookOpen size={17} />
+            Controls
+            <ChevronDown size={14} />
           </button>
           <button
             className="mobile-mini-btn"
@@ -812,11 +821,19 @@ export function App() {
               onTouchStart={(e) => {
                 shadeTouchY.current = e.touches[0]?.clientY ?? null;
               }}
+              onTouchMove={(e) => {
+                const startY = shadeTouchY.current;
+                const curY = e.touches[0]?.clientY ?? null;
+                if (startY !== null && curY !== null && startY - curY > 24) {
+                  shadeTouchY.current = null;
+                  setMobileShadeOpen(false);
+                }
+              }}
               onTouchEnd={(e) => {
                 const startY = shadeTouchY.current;
                 const endY = e.changedTouches[0]?.clientY ?? null;
                 shadeTouchY.current = null;
-                if (startY !== null && endY !== null && startY - endY > 24) {
+                if (startY !== null && endY !== null && startY - endY > 20) {
                   setMobileShadeOpen(false);
                 }
               }}
@@ -1025,12 +1042,19 @@ export function App() {
               if (!end) return;
               const dx = end.clientX - start.x;
               const dy = end.clientY - start.y;
-              if (Math.abs(dx) > 56 && Math.abs(dx) > Math.abs(dy) * 1.45) {
+              if (Math.abs(dx) > 52 && Math.abs(dx) > Math.abs(dy) * 1.4) {
                 if (dx < 0) {
                   player.goToSlide(slideIdx + 1);
                 } else {
                   player.goToSlide(slideIdx - 1);
                 }
+              } else if (
+                window.innerWidth <= 768 &&
+                window.scrollY <= 4 &&
+                dy > 52 &&
+                dy > Math.abs(dx) * 1.4
+              ) {
+                setMobileShadeOpen(true);
               }
             }}
           >

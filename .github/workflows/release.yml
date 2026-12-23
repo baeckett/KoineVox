@@ -65,7 +65,7 @@ jobs:
         uses: tauri-apps/tauri-action@v0
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-          VITE_AUDIO_BASE_URL: https://audio.evagrios.ro/v1
+          VITE_AUDIO_BASE_URL: https://huggingface.co/datasets/baeckett/KoineVox-Audio/resolve/main/v1
         with:
           projectPath: app
           tagName: ${{ github.ref_name }}
