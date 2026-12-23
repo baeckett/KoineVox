@@ -1,0 +1,1118 @@
+[
+  {
+    "book": "MAT",
+    "name": "Gospel of Matthew",
+    "greekName": "Κατὰ Μαθθαῖον",
+    "group": "Gospels",
+    "chapters": 28,
+    "verseCount": 1068,
+    "corpus": "nt"
+  },
+  {
+    "book": "MRK",
+    "name": "Gospel of Mark",
+    "greekName": "Κατὰ Μᾶρκον",
+    "group": "Gospels",
+    "chapters": 16,
+    "verseCount": 673,
+    "corpus": "nt"
+  },
+  {
+    "book": "LUK",
+    "name": "Gospel of Luke",
+    "greekName": "Κατὰ Λουκᾶν",
+    "group": "Gospels",
+    "chapters": 24,
+    "verseCount": 1149,
+    "corpus": "nt"
+  },
+  {
+    "book": "JHN",
+    "name": "Gospel of John",
+    "greekName": "Κατὰ Ἰωάννην",
+    "group": "Gospels",
+    "chapters": 21,
+    "verseCount": 866,
+    "corpus": "nt"
+  },
+  {
+    "book": "ACT",
+    "name": "Acts of the Apostles",
+    "greekName": "Πράξεις Ἀποστόλων",
+    "group": "History",
+    "chapters": 28,
+    "verseCount": 1002,
+    "corpus": "nt"
+  },
+  {
+    "book": "ROM",
+    "name": "Romans",
+    "greekName": "Πρὸς Ῥωμαίους",
+    "group": "Paul's Letters",
+    "chapters": 16,
+    "verseCount": 430,
+    "corpus": "nt"
+  },
+  {
+    "book": "1CO",
+    "name": "1 Corinthians",
+    "greekName": "Πρὸς Κορινθίους Αʹ",
+    "group": "Paul's Letters",
+    "chapters": 16,
+    "verseCount": 437,
+    "corpus": "nt"
+  },
+  {
+    "book": "2CO",
+    "name": "2 Corinthians",
+    "greekName": "Πρὸς Κορινθίους Βʹ",
+    "group": "Paul's Letters",
+    "chapters": 13,
+    "verseCount": 256,
+    "corpus": "nt"
+  },
+  {
+    "book": "GAL",
+    "name": "Galatians",
+    "greekName": "Πρὸς Γαλάτας",
+    "group": "Paul's Letters",
+    "chapters": 6,
+    "verseCount": 149,
+    "corpus": "nt"
+  },
+  {
+    "book": "EPH",
+    "name": "Ephesians",
+    "greekName": "Πρὸς Ἐφεσίους",
+    "group": "Paul's Letters",
+    "chapters": 6,
+    "verseCount": 155,
+    "corpus": "nt"
+  },
+  {
+    "book": "PHP",
+    "name": "Philippians",
+    "greekName": "Πρὸς Φιλιππησίους",
+    "group": "Paul's Letters",
+    "chapters": 4,
+    "verseCount": 104,
+    "corpus": "nt"
+  },
+  {
+    "book": "COL",
+    "name": "Colossians",
+    "greekName": "Πρὸς Κολοσσαεῖς",
+    "group": "Paul's Letters",
+    "chapters": 4,
+    "verseCount": 95,
+    "corpus": "nt"
+  },
+  {
+    "book": "1TH",
+    "name": "1 Thessalonians",
+    "greekName": "Πρὸς Θεσσαλονικεῖς Αʹ",
+    "group": "Paul's Letters",
+    "chapters": 5,
+    "verseCount": 89,
+    "corpus": "nt"
+  },
+  {
+    "book": "2TH",
+    "name": "2 Thessalonians",
+    "greekName": "Πρὸς Θεσσαλονικεῖς Βʹ",
+    "group": "Paul's Letters",
+    "chapters": 3,
+    "verseCount": 47,
+    "corpus": "nt"
+  },
+  {
+    "book": "1TI",
+    "name": "1 Timothy",
+    "greekName": "Πρὸς Τιμόθεον Αʹ",
+    "group": "Paul's Letters",
+    "chapters": 6,
+    "verseCount": 113,
+    "corpus": "nt"
+  },
+  {
+    "book": "2TI",
+    "name": "2 Timothy",
+    "greekName": "Πρὸς Τιμόθεον Βʹ",
+    "group": "Paul's Letters",
+    "chapters": 4,
+    "verseCount": 83,
+    "corpus": "nt"
+  },
+  {
+    "book": "TIT",
+    "name": "Titus",
+    "greekName": "Πρὸς Τίτον",
+    "group": "Paul's Letters",
+    "chapters": 3,
+    "verseCount": 46,
+    "corpus": "nt"
+  },
+  {
+    "book": "PHM",
+    "name": "Philemon",
+    "greekName": "Πρὸς Φιλήμονα",
+    "group": "Paul's Letters",
+    "chapters": 1,
+    "verseCount": 25,
+    "corpus": "nt"
+  },
+  {
+    "book": "HEB",
+    "name": "Hebrews",
+    "greekName": "Πρὸς Ἑβραίους",
+    "group": "General Epistles",
+    "chapters": 13,
+    "verseCount": 303,
+    "corpus": "nt"
+  },
+  {
+    "book": "JAS",
+    "name": "James",
+    "greekName": "Ἰακώβου",
+    "group": "General Epistles",
+    "chapters": 5,
+    "verseCount": 108,
+    "corpus": "nt"
+  },
+  {
+    "book": "1PE",
+    "name": "1 Peter",
+    "greekName": "Πέτρου Αʹ",
+    "group": "General Epistles",
+    "chapters": 5,
+    "verseCount": 105,
+    "corpus": "nt"
+  },
+  {
+    "book": "2PE",
+    "name": "2 Peter",
+    "greekName": "Πέτρου Βʹ",
+    "group": "General Epistles",
+    "chapters": 3,
+    "verseCount": 61,
+    "corpus": "nt"
+  },
+  {
+    "book": "1JN",
+    "name": "1 John",
+    "greekName": "Ἰωάννου Αʹ",
+    "group": "General Epistles",
+    "chapters": 5,
+    "verseCount": 105,
+    "corpus": "nt"
+  },
+  {
+    "book": "2JN",
+    "name": "2 John",
+    "greekName": "Ἰωάννου Βʹ",
+    "group": "General Epistles",
+    "chapters": 1,
+    "verseCount": 13,
+    "corpus": "nt"
+  },
+  {
+    "book": "3JN",
+    "name": "3 John",
+    "greekName": "Ἰωάννου Γʹ",
+    "group": "General Epistles",
+    "chapters": 1,
+    "verseCount": 15,
+    "corpus": "nt"
+  },
+  {
+    "book": "JUD",
+    "name": "Jude",
+    "greekName": "Ἰούδα",
+    "group": "General Epistles",
+    "chapters": 1,
+    "verseCount": 25,
+    "corpus": "nt"
+  },
+  {
+    "book": "REV",
+    "name": "Revelation",
+    "greekName": "Ἀποκάλυψις Ἰωάννου",
+    "group": "Revelation",
+    "chapters": 22,
+    "verseCount": 405,
+    "corpus": "nt"
+  },
+  {
+    "book": "GEN",
+    "name": "Genesis",
+    "greekName": "Γένεσις",
+    "group": "LXX · Pentateuch",
+    "corpus": "lxx",
+    "chapters": 50,
+    "verseCount": 1531
+  },
+  {
+    "book": "EXO",
+    "name": "Exodus",
+    "greekName": "Ἔξοδος",
+    "group": "LXX · Pentateuch",
+    "corpus": "lxx",
+    "chapters": 40,
+    "verseCount": 1163
+  },
+  {
+    "book": "LEV",
+    "name": "Leviticus",
+    "greekName": "Λευιτικόν",
+    "group": "LXX · Pentateuch",
+    "corpus": "lxx",
+    "chapters": 27,
+    "verseCount": 859
+  },
+  {
+    "book": "NUM",
+    "name": "Numbers",
+    "greekName": "Ἀριθμοί",
+    "group": "LXX · Pentateuch",
+    "corpus": "lxx",
+    "chapters": 36,
+    "verseCount": 1288
+  },
+  {
+    "book": "DEU",
+    "name": "Deuteronomy",
+    "greekName": "Δευτερονόμιον",
+    "group": "LXX · Pentateuch",
+    "corpus": "lxx",
+    "chapters": 34,
+    "verseCount": 958
+  },
+  {
+    "book": "JOS",
+    "name": "Joshua",
+    "greekName": "Ἰησοῦς Ναυή",
+    "group": "LXX · Historical",
+    "corpus": "lxx",
+    "chapters": 24,
+    "verseCount": 643
+  },
+  {
+    "book": "JDG",
+    "name": "Judges",
+    "greekName": "Κριταί",
+    "group": "LXX · Historical",
+    "corpus": "lxx",
+    "chapters": 21,
+    "verseCount": 618
+  },
+  {
+    "book": "RUT",
+    "name": "Ruth",
+    "greekName": "Ῥούθ",
+    "group": "LXX · Historical",
+    "corpus": "lxx",
+    "chapters": 4,
+    "verseCount": 85
+  },
+  {
+    "book": "1SA",
+    "name": "1 Kingdoms (1 Samuel)",
+    "greekName": "Βασιλειῶν Αʹ",
+    "group": "LXX · Historical",
+    "corpus": "lxx",
+    "chapters": 31,
+    "verseCount": 771
+  },
+  {
+    "book": "2SA",
+    "name": "2 Kingdoms (2 Samuel)",
+    "greekName": "Βασιλειῶν Βʹ",
+    "group": "LXX · Historical",
+    "corpus": "lxx",
+    "chapters": 24,
+    "verseCount": 693
+  },
+  {
+    "book": "1KI",
+    "name": "3 Kingdoms (1 Kings)",
+    "greekName": "Βασιλειῶν Γʹ",
+    "group": "LXX · Historical",
+    "corpus": "lxx",
+    "chapters": 22,
+    "verseCount": 754
+  },
+  {
+    "book": "2KI",
+    "name": "4 Kingdoms (2 Kings)",
+    "greekName": "Βασιλειῶν Δʹ",
+    "group": "LXX · Historical",
+    "corpus": "lxx",
+    "chapters": 25,
+    "verseCount": 719
+  },
+  {
+    "book": "1CH",
+    "name": "1 Chronicles",
+    "greekName": "Παραλειπομένων Αʹ",
+    "group": "LXX · Historical",
+    "corpus": "lxx",
+    "chapters": 29,
+    "verseCount": 930
+  },
+  {
+    "book": "2CH",
+    "name": "2 Chronicles",
+    "greekName": "Παραλειπομένων Βʹ",
+    "group": "LXX · Historical",
+    "corpus": "lxx",
+    "chapters": 36,
+    "verseCount": 820
+  },
+  {
+    "book": "EZR",
+    "name": "Ezra (2 Esdras)",
+    "greekName": "Ἔσδρας Βʹ",
+    "group": "LXX · Historical",
+    "corpus": "lxx",
+    "chapters": 10,
+    "verseCount": 280
+  },
+  {
+    "book": "NEH",
+    "name": "Nehemiah (2 Esdras)",
+    "greekName": "Νεεμίας",
+    "group": "LXX · Historical",
+    "corpus": "lxx",
+    "chapters": 23,
+    "verseCount": 649
+  },
+  {
+    "book": "EST",
+    "name": "Esther",
+    "greekName": "Ἐσθήρ",
+    "group": "LXX · Historical",
+    "corpus": "lxx",
+    "chapters": 10,
+    "verseCount": 266
+  },
+  {
+    "book": "JOB",
+    "name": "Job",
+    "greekName": "Ἰώβ",
+    "group": "LXX · Wisdom & Poetry",
+    "corpus": "lxx",
+    "chapters": 42,
+    "verseCount": 1068
+  },
+  {
+    "book": "PSA",
+    "name": "Psalms",
+    "greekName": "Ψαλμοί",
+    "group": "LXX · Wisdom & Poetry",
+    "corpus": "lxx",
+    "chapters": 150,
+    "verseCount": 2526
+  },
+  {
+    "book": "PRO",
+    "name": "Proverbs",
+    "greekName": "Παροιμίαι",
+    "group": "LXX · Wisdom & Poetry",
+    "corpus": "lxx",
+    "chapters": 30,
+    "verseCount": 875
+  },
+  {
+    "book": "ECC",
+    "name": "Ecclesiastes",
+    "greekName": "Ἐκκλησιαστής",
+    "group": "LXX · Wisdom & Poetry",
+    "corpus": "lxx",
+    "chapters": 12,
+    "verseCount": 222
+  },
+  {
+    "book": "SNG",
+    "name": "Song of Songs",
+    "greekName": "ᾎσμα ᾀσμάτων",
+    "group": "LXX · Wisdom & Poetry",
+    "corpus": "lxx",
+    "chapters": 8,
+    "verseCount": 117
+  },
+  {
+    "book": "ISA",
+    "name": "Isaiah",
+    "greekName": "Ἠσαΐας",
+    "group": "LXX · Major Prophets",
+    "corpus": "lxx",
+    "chapters": 66,
+    "verseCount": 1289
+  },
+  {
+    "book": "JER",
+    "name": "Jeremiah",
+    "greekName": "Ἰερεμίας",
+    "group": "LXX · Major Prophets",
+    "corpus": "lxx",
+    "chapters": 52,
+    "verseCount": 1296
+  },
+  {
+    "book": "LAM",
+    "name": "Lamentations",
+    "greekName": "Θρῆνοι",
+    "group": "LXX · Major Prophets",
+    "corpus": "lxx",
+    "chapters": 5,
+    "verseCount": 150
+  },
+  {
+    "book": "EZK",
+    "name": "Ezekiel",
+    "greekName": "Ἰεζεκιήλ",
+    "group": "LXX · Major Prophets",
+    "corpus": "lxx",
+    "chapters": 48,
+    "verseCount": 1265
+  },
+  {
+    "book": "DAN",
+    "name": "Daniel",
+    "greekName": "Δανιήλ",
+    "group": "LXX · Major Prophets",
+    "corpus": "lxx",
+    "chapters": 12,
+    "verseCount": 416
+  },
+  {
+    "book": "HOS",
+    "name": "Hosea",
+    "greekName": "Ὡσηέ",
+    "group": "LXX · Minor Prophets",
+    "corpus": "lxx",
+    "chapters": 14,
+    "verseCount": 197
+  },
+  {
+    "book": "JOL",
+    "name": "Joel",
+    "greekName": "Ἰωήλ",
+    "group": "LXX · Minor Prophets",
+    "corpus": "lxx",
+    "chapters": 3,
+    "verseCount": 52
+  },
+  {
+    "book": "AMO",
+    "name": "Amos",
+    "greekName": "Ἀμώς",
+    "group": "LXX · Minor Prophets",
+    "corpus": "lxx",
+    "chapters": 9,
+    "verseCount": 146
+  },
+  {
+    "book": "OBA",
+    "name": "Obadiah",
+    "greekName": "Ὀβδιού",
+    "group": "LXX · Minor Prophets",
+    "corpus": "lxx",
+    "chapters": 1,
+    "verseCount": 21
+  },
+  {
+    "book": "JON",
+    "name": "Jonah",
+    "greekName": "Ἰωνᾶς",
+    "group": "LXX · Minor Prophets",
+    "corpus": "lxx",
+    "chapters": 4,
+    "verseCount": 48
+  },
+  {
+    "book": "MIC",
+    "name": "Micah",
+    "greekName": "Μιχαίας",
+    "group": "LXX · Minor Prophets",
+    "corpus": "lxx",
+    "chapters": 7,
+    "verseCount": 105
+  },
+  {
+    "book": "NAM",
+    "name": "Nahum",
+    "greekName": "Ναούμ",
+    "group": "LXX · Minor Prophets",
+    "corpus": "lxx",
+    "chapters": 3,
+    "verseCount": 47
+  },
+  {
+    "book": "HAB",
+    "name": "Habakkuk",
+    "greekName": "Ἀμβακούμ",
+    "group": "LXX · Minor Prophets",
+    "corpus": "lxx",
+    "chapters": 3,
+    "verseCount": 56
+  },
+  {
+    "book": "ZEP",
+    "name": "Zephaniah",
+    "greekName": "Σοφονίας",
+    "group": "LXX · Minor Prophets",
+    "corpus": "lxx",
+    "chapters": 3,
+    "verseCount": 53
+  },
+  {
+    "book": "HAG",
+    "name": "Haggai",
+    "greekName": "Ἀγγαῖος",
+    "group": "LXX · Minor Prophets",
+    "corpus": "lxx",
+    "chapters": 2,
+    "verseCount": 38
+  },
+  {
+    "book": "ZEC",
+    "name": "Zechariah",
+    "greekName": "Ζαχαρίας",
+    "group": "LXX · Minor Prophets",
+    "corpus": "lxx",
+    "chapters": 14,
+    "verseCount": 211
+  },
+  {
+    "book": "MAL",
+    "name": "Malachi",
+    "greekName": "Μαλαχίας",
+    "group": "LXX · Minor Prophets",
+    "corpus": "lxx",
+    "chapters": 3,
+    "verseCount": 55
+  },
+  {
+    "book": "1ES",
+    "name": "1 Esdras",
+    "greekName": "Ἔσδρας Αʹ",
+    "group": "LXX · Apocrypha",
+    "corpus": "lxx",
+    "chapters": 9,
+    "verseCount": 430
+  },
+  {
+    "book": "TOB",
+    "name": "Tobit",
+    "greekName": "Τωβίτ",
+    "group": "LXX · Apocrypha",
+    "corpus": "lxx",
+    "chapters": 14,
+    "verseCount": 243
+  },
+  {
+    "book": "JDT",
+    "name": "Judith",
+    "greekName": "Ἰουδίθ",
+    "group": "LXX · Apocrypha",
+    "corpus": "lxx",
+    "chapters": 16,
+    "verseCount": 339
+  },
+  {
+    "book": "WIS",
+    "name": "Wisdom of Solomon",
+    "greekName": "Σοφία Σαλωμῶνος",
+    "group": "LXX · Apocrypha",
+    "corpus": "lxx",
+    "chapters": 19,
+    "verseCount": 424
+  },
+  {
+    "book": "SIR",
+    "name": "Sirach (Ecclesiasticus)",
+    "greekName": "Σοφία Σιράχ",
+    "group": "LXX · Apocrypha",
+    "corpus": "lxx",
+    "chapters": 51,
+    "verseCount": 1401
+  },
+  {
+    "book": "BAR",
+    "name": "Baruch",
+    "greekName": "Βαρούχ",
+    "group": "LXX · Apocrypha",
+    "corpus": "lxx",
+    "chapters": 5,
+    "verseCount": 141
+  },
+  {
+    "book": "LJE",
+    "name": "Letter of Jeremiah",
+    "greekName": "Ἐπιστολὴ Ἰερεμίου",
+    "group": "LXX · Apocrypha",
+    "corpus": "lxx",
+    "chapters": 1,
+    "verseCount": 72
+  },
+  {
+    "book": "1MA",
+    "name": "1 Maccabees",
+    "greekName": "Μακκαβαίων Αʹ",
+    "group": "LXX · Apocrypha",
+    "corpus": "lxx",
+    "chapters": 16,
+    "verseCount": 921
+  },
+  {
+    "book": "2MA",
+    "name": "2 Maccabees",
+    "greekName": "Μακκαβαίων Βʹ",
+    "group": "LXX · Apocrypha",
+    "corpus": "lxx",
+    "chapters": 15,
+    "verseCount": 553
+  },
+  {
+    "book": "3MA",
+    "name": "3 Maccabees",
+    "greekName": "Μακκαβαίων Γʹ",
+    "group": "LXX · Apocrypha",
+    "corpus": "lxx",
+    "chapters": 7,
+    "verseCount": 227
+  },
+  {
+    "book": "4MA",
+    "name": "4 Maccabees",
+    "greekName": "Μακκαβαίων Δʹ",
+    "group": "LXX · Apocrypha",
+    "corpus": "lxx",
+    "chapters": 18,
+    "verseCount": 481
+  },
+  {
+    "book": "PSS",
+    "name": "Psalms of Solomon",
+    "greekName": "Ψαλμοὶ Σαλωμῶνος",
+    "group": "LXX · Apocrypha",
+    "corpus": "lxx",
+    "chapters": 18,
+    "verseCount": 332
+  },
+  {
+    "book": "DID",
+    "name": "Didache (Teaching of the Twelve)",
+    "greekName": "Διδαχὴ τῶν δώδεκα ἀποστόλων",
+    "group": "Apostolic Fathers",
+    "corpus": "patristics",
+    "chapters": 16,
+    "verseCount": 100
+  },
+  {
+    "book": "1CL",
+    "name": "1 Clement",
+    "greekName": "Κλήμεντος πρὸς Κορινθίους Αʹ",
+    "group": "Apostolic Fathers",
+    "corpus": "patristics",
+    "chapters": 65,
+    "verseCount": 400
+  },
+  {
+    "book": "2CL",
+    "name": "2 Clement",
+    "greekName": "Κλήμεντος πρὸς Κορινθίους Βʹ",
+    "group": "Apostolic Fathers",
+    "corpus": "patristics",
+    "chapters": 20,
+    "verseCount": 118
+  },
+  {
+    "book": "IGN",
+    "name": "Epistles of Ignatius",
+    "greekName": "Ἰγνατίου Ἐπιστολαί",
+    "group": "Apostolic Fathers",
+    "corpus": "patristics",
+    "chapters": 27,
+    "verseCount": 205
+  },
+  {
+    "book": "POL",
+    "name": "Polycarp to the Philippians",
+    "greekName": "Πολυκάρπου πρὸς Φιλιππησίους",
+    "group": "Apostolic Fathers",
+    "corpus": "patristics",
+    "chapters": 14,
+    "verseCount": 38
+  },
+  {
+    "book": "MPO",
+    "name": "Martyrdom of Polycarp",
+    "greekName": "Μαρτύριον Πολυκάρπου",
+    "group": "Apostolic Fathers",
+    "corpus": "patristics",
+    "chapters": 23,
+    "verseCount": 59
+  },
+  {
+    "book": "BRN",
+    "name": "Epistle of Barnabas",
+    "greekName": "Βαρνάβα Ἐπιστολή",
+    "group": "Apostolic Fathers",
+    "corpus": "patristics",
+    "chapters": 21,
+    "verseCount": 194
+  },
+  {
+    "book": "DIO",
+    "name": "Epistle to Diognetus",
+    "greekName": "Πρὸς Διόγνητον Ἐπιστολή",
+    "group": "Apostolic Fathers",
+    "corpus": "patristics",
+    "chapters": 12,
+    "verseCount": 100
+  },
+  {
+    "book": "HER",
+    "name": "Shepherd of Hermas",
+    "greekName": "Ποιμὴν τοῦ Ἑρμᾶ",
+    "group": "Apostolic Fathers",
+    "corpus": "patristics",
+    "chapters": 27,
+    "verseCount": 727
+  },
+  {
+    "book": "1AP",
+    "name": "Justin Martyr · First Apology",
+    "greekName": "Ἰουστίνου Ἀπολογία Αʹ",
+    "group": "Greek Apologists",
+    "corpus": "patristics",
+    "chapters": 68,
+    "verseCount": 68
+  },
+  {
+    "book": "2AP",
+    "name": "Justin Martyr · Second Apology",
+    "greekName": "Ἰουστίνου Ἀπολογία Βʹ",
+    "group": "Greek Apologists",
+    "corpus": "patristics",
+    "chapters": 15,
+    "verseCount": 15
+  },
+  {
+    "book": "TRY",
+    "name": "Justin Martyr · Dialogue with Trypho",
+    "greekName": "Ἰουστίνου Διάλογος πρὸς Τρύφωνα",
+    "group": "Greek Apologists",
+    "corpus": "patristics",
+    "chapters": 142,
+    "verseCount": 752
+  },
+  {
+    "book": "LEG",
+    "name": "Athenagoras · Plea for the Christians",
+    "greekName": "Ἀθηναγόρου Πρεσβεία περὶ Χριστιανῶν",
+    "group": "Greek Apologists",
+    "corpus": "patristics",
+    "chapters": 37,
+    "verseCount": 174
+  },
+  {
+    "book": "RES",
+    "name": "Athenagoras · On the Resurrection",
+    "greekName": "Ἀθηναγόρου Περὶ ἀναστάσεως νεκρῶν",
+    "group": "Greek Apologists",
+    "corpus": "patristics",
+    "chapters": 25,
+    "verseCount": 126
+  },
+  {
+    "book": "AUT",
+    "name": "Theophilus of Antioch · To Autolycus",
+    "greekName": "Θεοφίλου Πρὸς Αὐτόλυκον",
+    "group": "Greek Apologists",
+    "corpus": "patristics",
+    "chapters": 3,
+    "verseCount": 82
+  },
+  {
+    "book": "TAT",
+    "name": "Tatian · Address to the Greeks",
+    "greekName": "Τατιανοῦ Πρὸς Ἕλληνας",
+    "group": "Greek Apologists",
+    "corpus": "patristics",
+    "chapters": 42,
+    "verseCount": 42
+  },
+  {
+    "book": "PRT",
+    "name": "Clement of Alexandria · Protrepticus",
+    "greekName": "Κλήμεντος Προτρεπτικὸς πρὸς Ἕλληνας",
+    "group": "Alexandrian Fathers",
+    "corpus": "patristics",
+    "chapters": 12,
+    "verseCount": 12
+  },
+  {
+    "book": "PAE",
+    "name": "Clement of Alexandria · Paedagogus",
+    "greekName": "Κλήμεντος Παιδαγωγός",
+    "group": "Alexandrian Fathers",
+    "corpus": "patristics",
+    "chapters": 3,
+    "verseCount": 40
+  },
+  {
+    "book": "QDS",
+    "name": "Clement of Alexandria · Who Is the Rich Man?",
+    "greekName": "Τίς ὁ σῳζόμενος πλούσιος",
+    "group": "Alexandrian Fathers",
+    "corpus": "patristics",
+    "chapters": 42,
+    "verseCount": 42
+  },
+  {
+    "book": "ORA",
+    "name": "Origen · On Prayer (De Oratione)",
+    "greekName": "Ὠριγένους Περὶ εὐχῆς",
+    "group": "Alexandrian Fathers",
+    "corpus": "patristics",
+    "chapters": 34,
+    "verseCount": 157
+  },
+  {
+    "book": "MAR",
+    "name": "Origen · Exhortation to Martyrdom",
+    "greekName": "Ὠριγένους Εἰς μαρτύριον προτρεπτικός",
+    "group": "Alexandrian Fathers",
+    "corpus": "patristics",
+    "chapters": 1,
+    "verseCount": 142
+  },
+  {
+    "book": "CEL",
+    "name": "Origen · Against Celsus (Books 1–2)",
+    "greekName": "Ὠριγένους Κατὰ Κέλσου",
+    "group": "Alexandrian Fathers",
+    "corpus": "patristics",
+    "chapters": 2,
+    "verseCount": 156
+  },
+  {
+    "book": "INC",
+    "name": "Athanasius · On the Incarnation",
+    "greekName": "Ἀθανασίου Περὶ τῆς ἐνανθρωπήσεως τοῦ Λόγου",
+    "group": "Alexandrian Fathers",
+    "corpus": "patristics",
+    "chapters": 57,
+    "verseCount": 331
+  },
+  {
+    "book": "BAS",
+    "name": "Basil the Great · Address to Young Men",
+    "greekName": "Βασιλείου Πρὸς τοὺς νέους",
+    "group": "Cappadocians & History",
+    "corpus": "patristics",
+    "chapters": 10,
+    "verseCount": 105
+  },
+  {
+    "book": "BLE",
+    "name": "Basil the Great · Letters (1–40)",
+    "greekName": "Βασιλείου Ἐπιστολαί",
+    "group": "Cappadocians & History",
+    "corpus": "patristics",
+    "chapters": 40,
+    "verseCount": 40
+  },
+  {
+    "book": "GNZ",
+    "name": "Gregory of Nazianzus · Moral Maxims",
+    "greekName": "Γρηγορίου τοῦ Θεολόγου Γνῶμαι",
+    "group": "Cappadocians & History",
+    "corpus": "patristics",
+    "chapters": 1,
+    "verseCount": 23
+  },
+  {
+    "book": "EHE",
+    "name": "Eusebius · Ecclesiastical History",
+    "greekName": "Εὐσεβίου Ἐκκλησιαστικὴ Ἱστορία",
+    "group": "Cappadocians & History",
+    "corpus": "patristics",
+    "chapters": 10,
+    "verseCount": 264
+  },
+  {
+    "book": "EVM",
+    "name": "Evagrius · To Monks (Ad Monachos)",
+    "greekName": "Εὐαγρίου Πρὸς μοναχούς",
+    "group": "Desert Fathers · Evagrius",
+    "corpus": "patristics",
+    "chapters": 1,
+    "verseCount": 342
+  },
+  {
+    "book": "EVV",
+    "name": "Evagrius · To a Virgin (Ad Virginem)",
+    "greekName": "Εὐαγρίου Πρὸς παρθένον",
+    "group": "Desert Fathers · Evagrius",
+    "corpus": "patristics",
+    "chapters": 1,
+    "verseCount": 149
+  },
+  {
+    "book": "EVF",
+    "name": "Evagrius · Letter on the Faith",
+    "greekName": "Εὐαγρίου Ἐπιστολὴ περὶ πίστεως",
+    "group": "Desert Fathers · Evagrius",
+    "corpus": "patristics",
+    "chapters": 1,
+    "verseCount": 40
+  },
+  {
+    "book": "EVR",
+    "name": "Evagrius · Foundations of Monastic Life",
+    "greekName": "Εὐαγρίου Τῶν κατὰ μοναχῶν πραγμάτων τὰ αἴτια",
+    "group": "Desert Fathers · Evagrius",
+    "corpus": "patristics",
+    "chapters": 1,
+    "verseCount": 11
+  },
+  {
+    "book": "EVH",
+    "name": "Evagrius · 33 Ordered Chapters",
+    "greekName": "Εὐαγρίου Κεφάλαια λγʹ κατʼ ἀκολουθίαν",
+    "group": "Desert Fathers · Evagrius",
+    "corpus": "patristics",
+    "chapters": 1,
+    "verseCount": 33
+  },
+  {
+    "book": "EVX",
+    "name": "Evagrius · Maxims (Sententiae)",
+    "greekName": "Εὐαγρίου Γνῶμαι",
+    "group": "Desert Fathers · Evagrius",
+    "corpus": "patristics",
+    "chapters": 1,
+    "verseCount": 26
+  },
+  {
+    "book": "EVE",
+    "name": "Evagrius · To Eulogios",
+    "greekName": "Εὐαγρίου Λόγος πρὸς Εὐλόγιον",
+    "group": "Desert Fathers · Evagrius",
+    "corpus": "patristics",
+    "chapters": 1,
+    "verseCount": 36
+  },
+  {
+    "book": "EVT",
+    "name": "Evagrius · On Evil Thoughts",
+    "greekName": "Εὐαγρίου Περὶ διαφόρων πονηρῶν λογισμῶν",
+    "group": "Desert Fathers · Evagrius",
+    "corpus": "patristics",
+    "chapters": 1,
+    "verseCount": 31
+  },
+  {
+    "book": "ENC",
+    "name": "Epictetus · Enchiridion",
+    "greekName": "Ἐπικτήτου Ἐγχειρίδιον",
+    "group": "Koine Philosophy",
+    "corpus": "koine",
+    "chapters": 53,
+    "verseCount": 105
+  },
+  {
+    "book": "DIS",
+    "name": "Epictetus · Discourses",
+    "greekName": "Ἐπικτήτου Διατριβαί",
+    "group": "Koine Philosophy",
+    "corpus": "koine",
+    "chapters": 5,
+    "verseCount": 2641
+  },
+  {
+    "book": "MED",
+    "name": "Marcus Aurelius · Meditations",
+    "greekName": "Μάρκου Ἀντωνίνου Τὰ εἰς ἑαυτόν",
+    "group": "Koine Philosophy",
+    "corpus": "koine",
+    "chapters": 12,
+    "verseCount": 577
+  },
+  {
+    "book": "OPI",
+    "name": "Philo · On the Creation",
+    "greekName": "Φίλωνος Περὶ τῆς κατὰ Μωυσέα κοσμοποιίας",
+    "group": "Jewish-Hellenistic",
+    "corpus": "koine",
+    "chapters": 1,
+    "verseCount": 172
+  },
+  {
+    "book": "API",
+    "name": "Josephus · Against Apion",
+    "greekName": "Ἰωσήπου Κατὰ Ἀπίωνος",
+    "group": "Jewish-Hellenistic",
+    "corpus": "koine",
+    "chapters": 2,
+    "verseCount": 616
+  },
+  {
+    "book": "VIT",
+    "name": "Josephus · Life (Vita)",
+    "greekName": "Ἰωσήπου Βίος",
+    "group": "Jewish-Hellenistic",
+    "corpus": "koine",
+    "chapters": 1,
+    "verseCount": 430
+  },
+  {
+    "book": "BJW",
+    "name": "Josephus · The Jewish War",
+    "greekName": "Ἰωσήπου Περὶ τοῦ Ἰουδαϊκοῦ πολέμου",
+    "group": "Jewish-Hellenistic",
+    "corpus": "koine",
+    "chapters": 7,
+    "verseCount": 4001
+  },
+  {
+    "book": "PLY",
+    "name": "Polybius · Histories (Books 1–3)",
+    "greekName": "Πολυβίου Ἱστορίαι",
+    "group": "Hellenistic History & Lives",
+    "corpus": "koine",
+    "chapters": 3,
+    "verseCount": 2876
+  },
+  {
+    "book": "ALX",
+    "name": "Plutarch · Life of Alexander",
+    "greekName": "Πλουτάρχου Ἀλέξανδρος",
+    "group": "Hellenistic History & Lives",
+    "corpus": "koine",
+    "chapters": 77,
+    "verseCount": 377
+  },
+  {
+    "book": "CSR",
+    "name": "Plutarch · Life of Caesar",
+    "greekName": "Πλουτάρχου Καῖσαρ",
+    "group": "Hellenistic History & Lives",
+    "corpus": "koine",
+    "chapters": 69,
+    "verseCount": 288
+  },
+  {
+    "book": "PAP",
+    "name": "Oxyrhynchus & Documentary Papyri",
+    "greekName": "Πάπυροι Ὀξυρύγχου",
+    "group": "Documentary Papyri",
+    "corpus": "koine",
+    "chapters": 5,
+    "verseCount": 18
+  }
+]

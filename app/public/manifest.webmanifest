@@ -1,0 +1,23 @@
+{
+  "name": "KoineVox — Learn Greek by Reading the Scriptures",
+  "short_name": "KoineVox",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#0d1522",
+  "theme_color": "#0d1522",
+  "description": "Learn Koine Greek by reading and listening to the New Testament, Septuagint, and Patristic texts with Near-Erasmian and Modern Greek audio, instant WordBrowser Cards, and interactive grammar.",
+  "icons": [
+    {
+      "src": "./icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}

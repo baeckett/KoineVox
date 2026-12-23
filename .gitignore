@@ -1,0 +1,35 @@
+# OS & Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Node & Vite
+node_modules/
+app/dist/
+app/tsconfig.tsbuildinfo
+*.log
+
+# Rust & Tauri
+app/src-tauri/target/
+app/src-tauri/gen/schemas/
+
+# Capacitor generated web assets & native build outputs
+app/android/.gradle/
+app/android/build/
+app/android/app/build/
+app/android/app/src/main/assets/public/
+app/ios/App/App/public/
+app/ios/App/Pods/
+app/ios/DerivedData/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Audio binaries, releases & temp workspaces
+dist-r2/
+dist-releases/
+.tmp/
+audit/

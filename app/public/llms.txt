@@ -1,0 +1,10 @@
+# KoineVox
+
+> Learn Greek by Reading the Scriptures — Cross-platform Koine & Ancient Greek study app (Web PWA, macOS Tauri, iOS/Android Capacitor) with 124 works, a 16,036-lemma lexicon, interactive WordBrowser Cards, live Greek conjugation/declension paradigms, and decoupled static audio databases.
+
+## Documentation & Specifications
+
+- [Project Overview](/docs/README.md): Features, 124-work library, quickstart, and architecture overview.
+- [Custom Audio Database Specification](/docs/AUDIO_DATABASE_SPEC.md): Exact directory layout, verse codes, AAC/LUFS encoding specs, manifest/catalog JSON schemas, and one-command packager for human voice recordings or third-party AI TTS models.
+- [AI Agent & Developer Guide](/docs/AGENTS.md): Repository map, data contracts, MorphGNT parsing invariants, TTS anti-hallucination rules, and build/audit commands.
+- [Academic Sources & Licenses](/docs/SOURCES.md): Complete bibliography and licensing for all 70 textual, morphological, and lexical sources across 124 works.

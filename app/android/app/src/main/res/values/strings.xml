@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">KoineVox</string>
+    <string name="title_activity_main">KoineVox</string>
+    <string name="package_name">app.koinevox.reader</string>
+    <string name="custom_url_scheme">app.koinevox.reader</string>
+</resources>
